@@ -52,4 +52,4 @@ Wandji Nkamgnia Gregoire Jordan
 Ein entschlossener Auszubildender im Bereich Entwicklung, leidenschaftlich an kontinuierlichem Lernen und der Umsetzung praktischer Projekte interessiert.  
 
 Kontakt: wandji009@gmail.com  
-📞 WhatsApp :https://wa.me/654822995
+📞 WhatsApp :https://wa.me/237653586943
